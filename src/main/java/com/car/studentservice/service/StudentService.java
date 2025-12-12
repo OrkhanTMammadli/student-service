@@ -5,7 +5,6 @@ import com.car.studentservice.entity.Student;
 import com.car.studentservice.repository.StudentRepository;
 import org.springframework.stereotype.Service;
 
-import javax.management.RuntimeErrorException;
 import java.util.List;
 
 @Service
